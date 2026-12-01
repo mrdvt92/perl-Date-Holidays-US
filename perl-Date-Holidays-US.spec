@@ -1,6 +1,6 @@
 Name:           perl-Date-Holidays-US
 Version:        0.09
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Date::Holidays Adapter for US Federal holidays
 License:        mit
 Group:          Development/Libraries
@@ -39,7 +39,8 @@ rm -rf $RPM_BUILD_ROOT
 
 %files
 %defattr(-,root,root,-)
-%doc Changes LICENSE META.json README.md
+%doc Changes META.json README.md
+%license LICENSE
 %{perl_vendorlib}/*
 %{_mandir}/man3/*
 
